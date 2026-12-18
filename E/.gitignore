@@ -1,0 +1,25 @@
+.classpath
+project.properties
+.project
+.settings
+bin/
+gen/
+.idea/
+*.iml
+out
+build
+local.properties
+.DS_Store
+.gradle
+signing.properties
+ffpr
+*.sh
+pkcs11.password
+app/play
+app/huawei
+
+!/scripts/drone-static-upload.sh
+!/scripts/drone-upload-exists.sh
+# Local service configuration (keep credentials out of Git)
+app/google-services.json
+app/src/huawei/agconnect-services.json
